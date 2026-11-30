@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Ventas 3D",
+    "slug": "ventas3d",
+    "version": "1.2.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.blackhole3d.ventas",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0C0C0C"
+      }
+    },
+    "plugins": [
+      "expo-sqlite",
+      "@react-native-google-signin/google-signin"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "67238a46-1926-44fa-b214-b625584437ad"
+      }
+    }
+  }
+}
